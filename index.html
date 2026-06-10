@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Niranjan Mathapati portfolio in an immersive storytelling interface.">
+  <title>Niranjan OS | Futuristic Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-theme="dark">
+  <div class="loader" id="loader" aria-live="polite" aria-label="Loading portfolio">
+    <div class="loader__core">
+      <p class="loader__title">BOOTING NIRANJAN OS</p>
+      <div class="loader__bar">
+        <span class="loader__progress"></span>
+      </div>
+      <p class="loader__hint">Compiling creativity, logic, and resilience...</p>
+    </div>
+  </div>
+
+  <canvas id="particle-canvas" aria-hidden="true"></canvas>
+
+  <div class="cursor cursor--dot" id="cursor-dot" aria-hidden="true"></div>
+  <div class="cursor cursor--ring" id="cursor-ring" aria-hidden="true"></div>
+
+  <header class="floating-nav" aria-label="Primary">
+    <a href="#hero" class="floating-nav__brand">NIRANJAN OS</a>
+    <nav class="floating-nav__menu">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#experience">Experience</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Toggle color theme">LIGHT MODE</button>
+  </header>
+
+  <main>
+    <section id="hero" class="scene scene--hero">
+      <div class="scene__window hero-window reveal">
+        <p class="window-label">/system/intro.exe</p>
+        <h1>Niranjan Mathapati</h1>
+        <p class="hero-window__sub">Building secure, scalable, and human-centered digital products.</p>
+        <p class="hero-window__typing">$ <span id="typing-text" aria-live="polite"></span><span class="typing-caret">|</span></p>
+        <div class="hero-window__chips">
+          <span>Bengaluru</span>
+          <span>B.Tech CSE</span>
+          <span>Expected 2026</span>
+        </div>
+        <a class="hero-window__cta" href="#projects">Open Project Workspace</a>
+      </div>
+      <div class="hero-hud reveal">
+        <p>Active stack</p>
+        <ul>
+          <li>HTML / CSS / JavaScript</li>
+          <li>Python / Java / SQL</li>
+          <li>UI Craft + Data Thinking</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="about" class="scene">
+      <article class="scene__window reveal">
+        <p class="window-label">/apps/about.panel</p>
+        <h2>About Me</h2>
+        <p>
+          Motivated Computer Science graduate seeking to launch a career in technology-driven environments.
+          Focused on building efficient, secure, and scalable software solutions through continuous learning.
+          Interested in exploring AI, web development, and data-driven applications.
+        </p>
+        <p>
+          I aim to apply academic knowledge to solve real-world challenges with creativity and teamwork,
+          growing into a versatile developer who contributes to meaningful digital transformation.
+        </p>
+      </article>
+    </section>
+
+    <section id="skills" class="scene">
+      <article class="scene__window reveal">
+        <p class="window-label">/apps/skills.matrix</p>
+        <h2>Skills Matrix</h2>
+        <div class="skill-grid">
+          <button class="skill-card" data-level="Advanced"><strong>HTML</strong><span>Advanced</span></button>
+          <button class="skill-card" data-level="Advanced"><strong>CSS</strong><span>Advanced</span></button>
+          <button class="skill-card" data-level="Intermediate"><strong>JavaScript</strong><span>Intermediate</span></button>
+          <button class="skill-card" data-level="Intermediate"><strong>Python</strong><span>Intermediate</span></button>
+          <button class="skill-card" data-level="Intermediate"><strong>Java</strong><span>Intermediate</span></button>
+          <button class="skill-card" data-level="Intermediate"><strong>SQL</strong><span>Intermediate</span></button>
+          <button class="skill-card" data-level="Foundation"><strong>Oracle</strong><span>Foundation</span></button>
+          <button class="skill-card" data-level="Foundation"><strong>Excel</strong><span>Foundation</span></button>
+        </div>
+      </article>
+    </section>
+
+    <section id="projects" class="scene">
+      <article class="scene__window reveal">
+        <p class="window-label">/apps/projects.gallery</p>
+        <h2>Project Workspace</h2>
+        <div class="filters" role="toolbar" aria-label="Filter projects">
+          <button class="filter-btn is-active" data-filter="all" type="button">All</button>
+          <button class="filter-btn" data-filter="web" type="button">Web</button>
+          <button class="filter-btn" data-filter="react" type="button">React</button>
+          <button class="filter-btn" data-filter="ui" type="button">UI Motion</button>
+        </div>
+
+        <div class="project-layout">
+          <div class="project-grid" id="project-grid">
+            <article class="project-card" data-category="web react ui" tabindex="0">
+              <h3>Quiz Web Application</h3>
+              <p>Interactive quiz platform with score tracking, timer logic, and modular React components.</p>
+              <div class="project-links">
+                <a href="#" aria-label="Open Quiz App live preview">Live</a>
+                <a href="#" aria-label="Open Quiz App source">Code</a>
+              </div>
+            </article>
+
+            <article class="project-card" data-category="web ui" tabindex="0">
+              <h3>Movie Database Website</h3>
+              <p>Responsive movie browser with refined UI, subtle motion, and cloud-based media access flow.</p>
+              <div class="project-links">
+                <a href="https://mniranjan.netlify.app/" target="_blank" rel="noreferrer">Live</a>
+                <a href="#" aria-label="Open Movie DB source">Code</a>
+              </div>
+            </article>
+
+            <article class="project-card" data-category="web ui" tabindex="0">
+              <h3>Developer OS Portfolio</h3>
+              <p>Story-first portfolio interface using timeline panels, neon cards, and app-style interactions.</p>
+              <div class="project-links">
+                <a href="#hero" aria-label="Open this portfolio live preview">Live</a>
+                <a href="#" aria-label="Open portfolio source">Code</a>
+              </div>
+            </article>
+          </div>
+
+          <aside class="preview-panel" id="preview-panel" aria-live="polite">
+            <p class="preview-panel__label">LIVE PREVIEW</p>
+            <h3 id="preview-title">Hover a project</h3>
+            <p id="preview-description">Project details and visual intent will appear here.</p>
+            <div class="preview-panel__frame" id="preview-frame"></div>
+          </aside>
+        </div>
+      </article>
+    </section>
+
+    <section id="experience" class="scene">
+      <article class="scene__window reveal">
+        <p class="window-label">/apps/journey.timeline</p>
+        <h2>Experience Journey</h2>
+        <div class="timeline">
+          <div class="timeline-item">
+            <span>2026 (Expected)</span>
+            <h3>B.Tech (CSE), S.E.A College of Engineering and Technology</h3>
+            <p>CGPA: 8.2 | Core focus on software engineering, problem solving, and applied computing.</p>
+          </div>
+          <div class="timeline-item">
+            <span>2020 - 2022</span>
+            <h3>Science, SJPN PU College</h3>
+            <p>Strong academic foundation with score: 80.</p>
+          </div>
+          <div class="timeline-item">
+            <span>Certifications</span>
+            <h3>IBM, Infosys, Microsoft</h3>
+            <p>Python for Data Science, Basics of Python, Business Analytics with Excel, and professional writing skills.</p>
+          </div>
+          <div class="timeline-item">
+            <span>Beyond Academics</span>
+            <h3>Sports and Team Collaboration</h3>
+            <p>Active in volleyball and cricket, with disciplined learning habits through books and technical blogs.</p>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <section id="contact" class="scene scene--contact">
+      <article class="scene__window reveal">
+        <p class="window-label">/apps/contact.console</p>
+        <h2>Contact</h2>
+        <p>Open to internships, projects, and full-time opportunities where I can build useful, reliable software.</p>
+        <ul class="contact-list">
+          <li>Email: <a href="mailto:niranjanmathapati65@gmail.com">niranjanmathapati65@gmail.com</a></li>
+          <li>Phone: <a href="tel:+918618994141">+91 8618994141</a></li>
+          <li>LinkedIn: <a href="https://www.linkedin.com/in/niranjan_mathapati-566a80291" target="_blank" rel="noreferrer">linkedin.com/in/niranjan_mathapati-566a80291</a></li>
+          <li>Portfolio: <a href="https://mniranjan.netlify.app/" target="_blank" rel="noreferrer">mniranjan.netlify.app</a></li>
+        </ul>
+      </article>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>Designed as an immersive developer workspace. Built with HTML, CSS, and JavaScript.</p>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
